@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000000; 
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364, #4a6572, #7f8c8d);
+
+    box-shadow: 0 0 25px rgb(0, 238, 255), 0 0 30px rgb(34, 255, 0);
+    color: #ffffff;
+}
+
+.options{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+.div1{
+    padding: 20px;
+}
+#password{
+    padding:10px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color:grey;
+}
+
+#copy{
+    padding:10px;
+    border-radius: 12px;
+    font-size: 18px;
+}
+#copy:hover{
+    cursor: pointer;
+    background-color: grey;
+}
+
+.div2{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    padding:20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.div3{
+     display: flex;
+    justify-content: center;
+    
+
+}
+
+#generate{
+    width:fit-content;
+    padding:10px;
+    border-radius: 10px;
+    border: transparent;
+    background-color:blue;
+    color:white;
+    font-weight: bold;
+    font-size:20px;
+}
+#generate:hover{
+    background-color: rgb(4, 4, 164);
+    cursor: pointer;
+}
+
+option{
+    font-size: 15px;
+    font-weight: bold;
+    color:rgb(0, 0, 0);
+}
+#length{
+    font-size: 18px;
+    font-weight: bold;
+    color:red;
+    border-radius: 10px;
+    border:2px solid black;
+    
+}
